@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFinder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>devfinder</h1>
+            <div id="theme-toggle">
+                <span>DARK</span>
+                <span class="icon">🌙</span>
+            </div>
+        </header>
+
+        <section class="search-container">
+            <div class="search-bar">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="Search GitHub username...">
+                <button id="search-btn">Search</button>
+            </div>
+            <p id="error-msg" class="error-msg hidden">No results</p>
+        </section>
+
+        <main id="profile-container" class="profile-card hidden">
+            <div class="profile-header">
+                <img id="avatar" src="" alt="User Avatar" class="avatar">
+                <div class="profile-info">
+                    <div class="name-section">
+                        <h2 id="name">The Octocat</h2>
+                        <a href="#" id="login" target="_blank">@octocat</a>
+                    </div>
+                    <p id="bio">This profile has no bio</p>
+                </div>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-box">
+                    <h4>Repos</h4>
+                    <p id="repos">0</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Followers</h4>
+                    <p id="followers">0</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Following</h4>
+                    <p id="following">0</p>
+                </div>
+            </div>
+
+            <div class="repos-section">
+                <h3>Latest Repositories</h3>
+                <div id="repos-list" class="repos-list">
+                    <!-- Repos injected here -->
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
